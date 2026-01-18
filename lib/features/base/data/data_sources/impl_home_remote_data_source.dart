@@ -69,3 +69,5 @@ class ImplHomeRemoteDataSource extends HomeRemoteDataSource {
     return await GenericHttpImpl<String>()(model);
   }
 }
+
+
